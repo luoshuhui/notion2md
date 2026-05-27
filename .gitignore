@@ -1,0 +1,30 @@
+# Binaries
+notion2md
+*.exe
+
+# Output directories
+notion-export/
+notion/
+
+# State files
+.notion2md/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go
+vendor/
